@@ -166,3 +166,10 @@ python -m experiments.scripts.diagnostics.mode_eval --suite smoke     # star / n
 - `__pycache__`、`.pytest_cache`、`.ruff_cache`、`*.egg-info/` 等生成物不入库。
 - `experiments/outputs/`、`logs/`、`archived` 不入库。
 - `scripts/figures/legacy/` 仅保留历史版本，当前流程不使用。
+
+## 许可
+
+本仓库以 [MIT License](LICENSE) 发布。
+
+便携包会一并分发第三方依赖（PyTorch、SciPy、Astropy、rawpy/LibRaw 等）。这些依赖各自的许可文件
+随包保留在 `site-packages/<pkg>-<ver>.dist-info/licenses/` 下，再分发时请一并保留。
